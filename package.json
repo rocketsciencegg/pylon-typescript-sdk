@@ -28,7 +28,7 @@
     "axios": "^1.21.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.10",
     "typescript": "^7.0.2"
   },
   "files": [
