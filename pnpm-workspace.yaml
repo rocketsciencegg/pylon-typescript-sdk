@@ -8,3 +8,9 @@
 # pnpm 12 reads project settings from pnpm-workspace.yaml, so the guard lives here.
 # The age check applies to every dependency.
 minimumReleaseAge: 10080
+
+# axios 1.22.0 depends on form-data ^4.0.6, which resolves to 4.0.6
+# (GHSA-wxgx-7vwv-qx7f / CVE-2026-145492). 4.0.7 is the same-major patch
+# and is older than the release-age window.
+overrides:
+  "form-data@>=4.0.0 <4.0.7": "4.0.7"
